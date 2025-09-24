@@ -1,0 +1,42 @@
+import type { Metadata } from "next";
+import "./globals.css";
+
+/**
+ * Metadata for the page
+ */
+export const metadata: Metadata = {
+  title: "Simis Agent",
+  description: "An onchain agent built with AgentKit",
+};
+
+/**
+ * Root layout for the page
+ *
+ * @param {object} props - The props for the root layout
+ * @param {React.ReactNode} props.children - The children for the root layout
+ * @returns {React.ReactNode} The root layout
+ */
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en">
+      <body className="bg-gray-100 dark:bg-gray-900 dark flex flex-col min-h-screen">
+        {/* Header (Fixed Height) */}
+        <header className="py-6 flex items-center justify-center relative">
+          <img
+            src="/simis.png"
+            alt="Simis"
+            className="h-12"
+          />
+        </header>
+
+        {/* Main Content (Dynamic, Grows but Doesn't Force Scroll) */}
+        <main className="flex-grow flex items-center justify-center px-4">{children}</main>
+
+      </body>
+    </html>
+  );
+}

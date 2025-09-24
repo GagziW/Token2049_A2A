@@ -1,0 +1,31 @@
+
+> onchain-agent@0.1.0 dev
+> next dev
+
+ ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /Users/gagzi/package-lock.json as the root directory.
+ To silence this warning, set `outputFileTracingRoot` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/output#caveats for more information.
+ Detected additional lockfiles: 
+   * /Users/gagzi/Code/token2049/onchain-agent/package-lock.json
+
+   ▲ Next.js 15.5.3
+   - Local:        http://localhost:3000
+   - Network:      http://10.16.35.191:3000
+   - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 1643ms
+ ○ Compiling /api/agent ...
+ ✓ Compiled /api/agent in 1584ms (5373 modules)
+bigint: Failed to load bindings, pure JS will be used (try npm run rebuild?)
+(node:13038) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Zod field at `#/definitions/CdpApiActionProvider_request_faucet_funds/properties/assetId` uses `.optional()` without `.nullable()` which is not supported by the API. See: https://platform.openai.com/docs/guides/structured-outputs?api-mode=responses#all-fields-must-be-required
+This will become an error in a future version of the SDK.
+Zod field at `#/definitions/CdpApiActionProvider_swap/properties/network` uses `.optional()` without `.nullable()` which is not supported by the API. See: https://platform.openai.com/docs/guides/structured-outputs?api-mode=responses#all-fields-must-be-required
+This will become an error in a future version of the SDK.
+Zod field at `#/definitions/X402ActionProvider_retry_http_request_with_x402/properties/headers` uses `.optional()` without `.nullable()` which is not supported by the API. See: https://platform.openai.com/docs/guides/structured-outputs?api-mode=responses#all-fields-must-be-required
+This will become an error in a future version of the SDK.
+ POST /api/agent 200 in 7829ms
+[?25h
