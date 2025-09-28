@@ -1,81 +1,60 @@
-# Onchain Agent Powered by AgentKit
+# Onchain AI Agent for DeFi Operations
 
-This is a [Next.js](https://nextjs.org) project bootstrapped with `create-onchain-agent`.  
+A simple AI agent built for **Token2049 Hackathon** that uses the **x402 protocol** to perform DeFi operations on blockchain networks.
 
-It integrates [AgentKit](https://github.com/coinbase/agentkit) to provide AI-driven interactions with on-chain capabilities.
+## 🚀 Overview
 
-## Getting Started
+This Next.js application demonstrates an AI-powered agent capable of:
+- Executing DeFi transactions
+- Managing ERC20 tokens
+- Interacting with blockchain protocols
+- Using x402 protocol for enhanced onchain capabilities
 
-First, install dependencies:
+Built with [AgentKit](https://github.com/coinbase/agentkit) and Coinbase's CDP infrastructure.
 
-```sh
-npm install
-```
+## 🛠 Quick Start
 
-Then, configure your environment variables:
+1. **Install dependencies:**
+   ```sh
+   npm install
+   ```
 
-```sh
-mv .env.local .env
-```
+2. **Configure environment:**
+   ```sh
+   mv .env.local .env
+   # Add your API keys and wallet configuration
+   ```
 
-Run the development server:
+3. **Run the development server:**
+   ```sh
+   npm run dev
+   ```
 
-```sh
-npm run dev
-```
+4. **Open [http://localhost:3001](http://localhost:3001)** to interact with the agent.
 
-Open [http://localhost:3000](http://localhost:3000) in your browser to see the project.
+## 🔧 Configuration
 
+### LLM Setup
+Choose your AI model:
+- **OpenAI**: Set `LLM_PROVIDER=openai` and add `OPENAI_API_KEY`
+- **Ollama**: Set `LLM_PROVIDER=ollama` for local models
 
-## Configuring Your Agent
+### Wallet & Actions
+The agent is configured with:
+- CDP Wallet Provider for blockchain interactions
+- ERC20 Action Provider for token operations
+- x402 Action Provider for protocol-specific features
+- Swap and faucet providers for DeFi functionality
 
-You can [modify your configuration](https://github.com/coinbase/agentkit/tree/main/typescript/agentkit#usage) of the agent. By default, your agentkit configuration occurs in the `/api/agent/prepare-agentkit.ts` file, and agent instantiation occurs in the `/api/agent/create-agent.ts` file.
+## 🎯 Hackathon Focus
 
-### 1. Select Your LLM
-Choose between OpenAI (remote) or Ollama (local) models:
+Created specifically for Token2049 to showcase:
+- AI-driven DeFi automation
+- x402 protocol integration
+- Seamless onchain agent interactions
 
-**For OpenAI (default):**
-```env
-LLM_PROVIDER=openai
-OPENAI_API_KEY=your_openai_api_key
-OPENAI_MODEL=gpt-4o-mini
-```
+## 📚 Learn More
 
-**For Ollama (local models):**
-```env
-LLM_PROVIDER=ollama
-OLLAMA_MODEL=gpt-oss:20b
-OLLAMA_BASE_URL=http://localhost:11434
-```
-
-### 2. Select Your Wallet Provider
-AgentKit requires a **Wallet Provider** to interact with blockchain networks.
-
-### 3. Select Your Action Providers
-Action Providers define what your agent can do. You can use built-in providers or create your own.
-
----
-
-## Next Steps
-
-- Explore the AgentKit README: [AgentKit Documentation](https://github.com/coinbase/agentkit)
-- Learn more about available Wallet Providers & Action Providers.
-- Experiment with custom Action Providers for your specific use case.
-
----
-
-## Learn More
-
-- [Learn more about CDP](https://docs.cdp.coinbase.com/)
-- [Learn more about AgentKit](https://docs.cdp.coinbase.com/agentkit/docs/welcome)
-- [Learn more about Next.js](https://nextjs.org/docs)
-- [Learn more about Tailwind CSS](https://tailwindcss.com/docs)
-
----
-
-## Contributing
-
-Interested in contributing to AgentKit? Follow the contribution guide:
-
-- [Contribution Guide](https://github.com/coinbase/agentkit/blob/main/CONTRIBUTING.md)
-- Join the discussion on [Discord](https://discord.gg/CDP)
+- [AgentKit Documentation](https://docs.cdp.coinbase.com/agentkit/docs/welcome)
+- [x402 Protocol](https://x402.org/)
+- [Coinbase CDP](https://docs.cdp.coinbase.com/)
